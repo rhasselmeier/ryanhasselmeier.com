@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
      Set FORM_ENDPOINT to your form URL. Leave empty to force the
      phone fallback instead of a broken submit. */
   FORM_PROVIDER: "json",
-  FORM_ENDPOINT: "https://agii-vapi-bridge-9383.twil.io/web-contact",
+  FORM_ENDPOINT: "https://agii-web-intake-3319.twil.io/web-contact",
 
   /* Cloudflare Turnstile — AGII/T4 default bot protection.
      Public site key only. The secret stays in the form backend,
